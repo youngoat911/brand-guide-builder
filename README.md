@@ -15,22 +15,33 @@ and print templates, copy rules and guardrails.
 
 ## Install
 
-**Claude Code**
+### Easiest: ask Claude Code
+
+Paste this into Claude Code:
+
+```
+Install the skill from https://github.com/youngoat911/brand-guide-builder-
+into ~/.claude/skills/brand-guide-builder
+```
+
+Then start a new session and ask for a brand guide.
+
+### One command (Claude Code)
 
 ```bash
 git clone https://github.com/youngoat911/brand-guide-builder-.git ~/.claude/skills/brand-guide-builder
 ```
 
-Start a new session and ask for a brand guide.
+### Claude app (no terminal)
 
-**Claude app**
+1. On GitHub, click **Code → Download ZIP** and unzip it.
+2. Rename the folder to `brand-guide-builder`, then zip it again.
+3. In Claude, open **Settings → Capabilities → Skills → Upload skill** and pick the zip.
 
-Zip the folder (so the zip contains `brand-guide-builder/SKILL.md`), then go
-to Settings → Capabilities → Skills → Upload skill:
+### Check it works
 
-```bash
-cd ~/.claude/skills && zip -r brand-guide-builder.zip brand-guide-builder -x '*/.git/*'
-```
+Ask Claude: *"Make a brand guide for my bakery."* It should start with a
+list of intake questions.
 
 Needs Python 3.9+. For PNG/PDF export, Playwright or Chrome/Edge (optional).
 
