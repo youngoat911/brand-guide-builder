@@ -1,0 +1,15 @@
+# Generated output
+out/
+*.pdf
+*.png
+
+# Real brand data stays private. Copy examples/brand.example.json to brand.json.
+brand.json
+
+# Packaging and local test runs
+*.zip
+*.skill
+*-workspace/
+__pycache__/
+*.pyc
+.DS_Store

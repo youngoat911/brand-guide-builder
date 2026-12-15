@@ -1,0 +1,22 @@
+[
+  {"query": "I just opened a small bakery and I need a proper brand guide: colours, fonts, how to use the logo, the lot. Can you put one together?", "should_trigger": true},
+  {"query": "can u make a brand kit for my yoga studio? i have a logo svg already, want colours + fonts + some instagram post templates that look on-brand", "should_trigger": true},
+  {"query": "Our startup needs a style guide before we hire a freelance designer. We have two colours (#0B3D91 and #F2C14E) and nothing else. Build out the full palette with contrast checks and a type hierarchy.", "should_trigger": true},
+  {"query": "I run a primary school PTA and we keep making flyers that all look different. Can you create a brand identity doc with colour palette, fonts and rules so volunteers stay consistent?", "should_trigger": true},
+  {"query": "Need logo usage rules for our charity: clear space, minimum size, what not to do, plus business card and letterhead specs. The logo files are in ./assets/logo/", "should_trigger": true},
+  {"query": "Give me a colour palette for a sustainable coffee roaster, with roles for each colour, accessible text pairs and CMYK values for the printer", "should_trigger": true},
+  {"query": "We're rebranding our accounting firm. I want one document the whole team can follow: tone of voice, words we don't use, colours, typography, templates for social posts", "should_trigger": true},
+  {"query": "Turn this into an on-brand template set for my food truck: tagline 'Fresh. Fast. Local.', colours orange and charcoal. I need a business card and a 4:5 social post", "should_trigger": true},
+  {"query": "make me a brand book for my dog grooming business, I want it as a PDF I can send to my printer", "should_trigger": true},
+  {"query": "Can you help me define our brand identity? We're a 3-person web agency and every proposal looks different. Need voice rules, palette, fonts, and design tokens for our site", "should_trigger": true},
+  {"query": "make a logo for my plumbing company, something with a wrench", "should_trigger": false},
+  {"query": "write a blog post about why small businesses need consistent branding, about 800 words", "should_trigger": false},
+  {"query": "Convert this hex colour #3A7BD5 to RGB and HSL please", "should_trigger": false},
+  {"query": "My React app's tailwind.config.js has a messy colour section, can you refactor it into a theme object and fix the dark mode classes?", "should_trigger": false},
+  {"query": "Write an Instagram caption for our bakery's new sourdough, keep it fun and add hashtags", "should_trigger": false},
+  {"query": "What's the difference between a brand identity and a brand image? Explain for a marketing class", "should_trigger": false},
+  {"query": "Review my PDF résumé and tell me if the fonts and layout look professional", "should_trigger": false},
+  {"query": "Generate a product photo of our ceramic mug on a wooden table with soft morning light", "should_trigger": false},
+  {"query": "Our CSS has a contrast bug: grey placeholder text on the login form fails accessibility. Fix the colour in src/styles/forms.css", "should_trigger": false},
+  {"query": "Come up with 10 name ideas for a coffee shop in a small seaside town", "should_trigger": false}
+]
