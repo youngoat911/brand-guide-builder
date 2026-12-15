@@ -1,0 +1,201 @@
+{
+  "color": {
+    "paper": {
+      "$type": "color",
+      "$value": "#F6F3EE",
+      "name": "Paper",
+      "role": "base",
+      "share": 40
+    },
+    "teal": {
+      "$type": "color",
+      "$value": "#1F4E5A",
+      "name": "Deep Teal",
+      "role": "primary",
+      "share": 30
+    },
+    "sage": {
+      "$type": "color",
+      "$value": "#8FA89B",
+      "name": "Sage",
+      "role": "secondary",
+      "share": 12
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#1C1F24",
+      "name": "Ink",
+      "role": "ink",
+      "share": 8
+    },
+    "stone": {
+      "$type": "color",
+      "$value": "#DDD6CA",
+      "name": "Stone",
+      "role": "support",
+      "share": 6
+    },
+    "ember": {
+      "$type": "color",
+      "$value": "#B8501C",
+      "name": "Ember",
+      "role": "accent",
+      "share": 4
+    }
+  },
+  "role": {
+    "base": {
+      "$type": "color",
+      "$value": "{color.paper}"
+    },
+    "primary": {
+      "$type": "color",
+      "$value": "{color.teal}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.sage}"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "{color.ink}"
+    },
+    "support": {
+      "$type": "color",
+      "$value": "{color.stone}"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "{color.ember}"
+    },
+    "on-primary": {
+      "$type": "color",
+      "$value": "{role.base}",
+      "contrast": 8.26
+    },
+    "on-secondary": {
+      "$type": "color",
+      "$value": "{role.ink}",
+      "contrast": 6.49
+    },
+    "on-accent": {
+      "$type": "color",
+      "$value": "{role.base}",
+      "contrast": 4.52
+    }
+  },
+  "font": {
+    "text": {
+      "$type": "fontFamily",
+      "$value": "\"Noto Sans\", Arial, Helvetica, sans-serif",
+      "licence": "SIL Open Font License 1.1"
+    },
+    "display": {
+      "$type": "fontFamily",
+      "$value": "\"Noto Serif\", Georgia, 'Times New Roman', serif",
+      "licence": "SIL Open Font License 1.1"
+    }
+  },
+  "type": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "56px",
+        "lineHeight": 1.05,
+        "fontWeight": 600
+      }
+    },
+    "h1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "40px",
+        "lineHeight": 1.1,
+        "fontWeight": 600
+      }
+    },
+    "h2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "28px",
+        "lineHeight": 1.2,
+        "fontWeight": 600
+      }
+    },
+    "h3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": "20px",
+        "lineHeight": 1.3,
+        "fontWeight": 600
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": "16px",
+        "lineHeight": 1.5,
+        "fontWeight": 400
+      }
+    },
+    "small": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": "13px",
+        "lineHeight": 1.45,
+        "fontWeight": 400
+      }
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": "12px",
+        "lineHeight": 1.3,
+        "fontWeight": 600,
+        "letterSpacing": "0.08em"
+      }
+    }
+  },
+  "space": {
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "7": {
+      "$type": "dimension",
+      "$value": "64px"
+    }
+  },
+  "radius": {
+    "default": {
+      "$type": "dimension",
+      "$value": "4px"
+    }
+  }
+}
